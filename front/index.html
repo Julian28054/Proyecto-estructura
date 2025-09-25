@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Pacientes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Formulario de Pacientes</h2>
+    
+    <!-- FORMULARIO PARA GUARDAR (este ya lo ves, con sus inputs) -->
+    <h3>Guardar Nuevo Paciente</h3>
+    <form id="pacientes">   
+        <div>
+            <label for="id_del_paciente">ID del paciente:</label>
+            <input type="text" id="id_del_paciente" name="id_del_paciente" placeholder="ID del paciente">
+        </div>
+        <br>
+        <div>
+            <label for="Nombre">Nombre:</label>
+            <input type="text" id="Nombre" name="Nombre" placeholder="Nombre">
+        </div>
+        <br>
+        <div>
+            <label for="Muestra_a_analizar">Muestra a analizar:</label>
+            <input type="text" id="Muestra_a_analizar" name="Muestra_a_analizar" placeholder="Muestra a analizar">
+        </div>
+        <br>
+        <div>
+            <button type="submit">Guardar</button>
+        </div>
+    </form>
+
+    <!-- NUEVA SECCIÓN: BUSCAR (aquí está el input que no ves - copia esto exacto) -->
+    <br><br>  <!-- Espacio extra para separar visualmente -->
+    <h3>Buscar Paciente</h3>
+    <div>
+        <label for="idBuscar">Ingresa ID para buscar:</label><br>  <!-- Label del input nuevo -->
+        <input type="text" id="idBuscar" placeholder="ID del paciente a buscar" style="width: 200px; padding: 5px;">  <!-- ¡EL INPUT NUEVO! Editable, con estilo para que se vea claro -->
+    </div>
+    <br>
+    <div>
+        <button id="buscarBtn" style="padding: 5px 10px;">Buscar paciente</button>  <!-- Botón nuevo -->
+    </div>
+    <br>
+
+    <!-- ÁREA DE RESULTADOS (cuadro gris) -->
+    <div id="resultados" style="border: 1px solid #ccc; padding: 10px; min-height: 50px; background-color: #f9f9f9;">
+        <!-- Aquí se mostrarán los resultados de la búsqueda -->
+    </div>
+
+    <!-- SCRIPT (debe estar al final) -->
+    <script src="script.js"></script>
+</body>
+</html>
